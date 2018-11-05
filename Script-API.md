@@ -14,6 +14,9 @@ Ajouts fichier(s) ou dossier(s) : \
 Suppressions fichier(s) ou dossier(s) : \
   `- Source\des\fichiers\ciblés\aSupprimer.img` ou `- \Source\des\dossiers\a\supprimer\`
 
+Suppressions fichier(s) ou dossier(s) : \
+  `* C:\Chemin\de\destination\de\la\collecte\multiple`
+
 ### Exemple complet :
 
   `= \Destination\dans\mes\liseuses`\
@@ -24,3 +27,5 @@ Suppressions fichier(s) ou dossier(s) : \
   `+ C:\Chemin\du\dossier_1`\
   `= \Autre\Destination\dans\mes\liseuses`\
   `+ C:\Chemin\des\fichiers\photo_1.img`
+  `= \Destination\dans\mes\liseuses`\
+  `* C:\Chemin\du\dossier\collecté\depuis\liseuses\vers\PC\
