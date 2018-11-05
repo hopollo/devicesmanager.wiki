@@ -28,4 +28,4 @@ Collecter un dossier : \
   `= \Autre\Destination\dans\mes\liseuses`\
   `+ C:\Chemin\des\fichiers\photo_1.img`
   `= \Destination\dans\mes\liseuses`\
-  `* C:\Chemin\du\dossier\collecté\depuis\liseuses\vers\PC\
+  `* C:\Chemin\du\dossier\collecté\depuis\liseuses\vers\PC\`
