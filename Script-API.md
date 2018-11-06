@@ -15,7 +15,7 @@ Suppressions fichier(s) ou dossier(s) : \
   `- Source\des\fichiers\ciblés\aSupprimer.img` ou `- \Source\des\dossiers\a\supprimer\`
 
 Collecter un dossier : \
-  `* C:\Chemin\de\destination\de\la\collecte\multiple`
+  `* \Chemin\de\collecte\dans\liseuses`
 
 ### Exemple complet :
 
@@ -27,5 +27,5 @@ Collecter un dossier : \
   `+ C:\Chemin\du\dossier_1`\
   `= \Autre\Destination\dans\mes\liseuses`\
   `+ C:\Chemin\des\fichiers\photo_1.img`\
-  `= \Destination\dans\mes\liseuses`\
-  `* C:\Chemin\du\dossier\collecté\depuis\liseuses\vers\PC\`
+  `= C:\Destination\sur\PC`\
+  `* \Chemin\du\dossier\a\collecter\dans\liseuses`
